@@ -1,0 +1,20 @@
+# Conker's Bad Fur Day 한글 패치 — 리컴프(Conker's Bad Fur Day: Reloaded / Recompiled) 모드
+[manifest]
+id = "conker_korean"
+version = "0.9.0"
+display_name = "Korean Translation (한글 패치)"
+description = "Conker's Bad Fur Day Korean translation: dialogue, menus, help pages and captions for unsubtitled voice lines."
+short_description = "Conker's Bad Fur Day Korean translation"
+authors = [ "hospi" ]
+game_id = "conker"
+minimum_recomp_version = "0.1.0"
+dependencies = []
+optional_dependencies = []
+native_libraries = [ { name = "conker_korean_fix", funcs = [ "kr_fix_thunks" ] } ]
+
+[inputs]
+elf_path = "build/mod.elf"
+mod_filename = "conker_korean"
+func_reference_syms_file = "syms/conker.us.syms.toml"
+data_reference_syms_files = [ "syms/conker.us.datasyms.toml" ]
+additional_files = [ "patch.bps" ]

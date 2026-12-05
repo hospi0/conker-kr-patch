@@ -58,25 +58,25 @@
      "id": 3259,
      "bytes": 79,
      "en": "\nOh, I can't\nseem to get\nany further . . .\nI'm sure there\nwas something . . .\nº",
-     "ko": "\n오, 더는\n못 가겠는데. . .\n분명 뭔가\n있었는데. . ."
+     "ko": "\n오, 더는\n못 가겠는데. . .\n분명 뭔가\n있었는데. . .\nº"
     },
     {
      "id": 3260,
      "bytes": 59,
      "en": "Ah yes, now\nI remember !\nHold ® down and I\n\nshould crouch\nº",
-     "ko": "아 맞다, 이제\n생각났다!\n® 를 누르면\n\n웅크린다.\n"
+     "ko": "아 맞다, 이제\n생각났다!\n® 를 누르고 있으면\n\n웅크린다.\nº"
     },
     {
      "id": 3261,
      "bytes": 65,
      "en": "Now then,\nwhat was it?\nOh yeah . . .\nPress ¨ to jump\nextra high\nº",
-     "ko": "그래서,\n뭐였더라?\n아 맞다. . .\n¨ 누르면\n높이 뛴다\n"
+     "ko": "그래서,\n뭐였더라?\n아 맞다. . .\n¨ 누르면\n높이 뛴다.\nº"
     },
     {
      "id": 3262,
      "bytes": 128,
      "en": "Then ¨ again to do that\nfunny helicoptery tail thing.\nNow that makes me hover.\nHmm . . .  I should easily\nget across that gap.\nº",
-     "ko": "¨ 를 또 누르면\n꼬리로 헬리콥터처럼\n뜬다.\n그러면 공중에 뜬다.\n"
+     "ko": "¨ 를 한 번 더 누르면\n꼬리를 헬리콥터처럼\n돌려서 공중에 뜬다.\n흠. . . 저 틈은\n쉽게 건너겠군.\nº"
     },
     {
      "id": 3263,
@@ -94,7 +94,7 @@
      "id": 3264,
      "bytes": 123,
      "en": "Hang on . . . \nThere is something\nmissing here. Didn't I have a . . .\nAh . . .\nTry pressing ©\nand see what\nthat does. . .\nº",
-     "ko": "잠깐. . .\n뭔가 빠졌는데.\n안 그런가?\n"
+     "ko": "잠깐. . .\n뭔가 빠졌는데.\n나한테 그게 있지 않았나. . .\n아. . .\n© 를 눌러서\n어떻게 되나\n봐야지. . .\nº"
     },
     {
      "id": 3265,
@@ -112,7 +112,7 @@
      "id": 3266,
      "bytes": 130,
      "en": "\nAnd if I'm a lot\nmore confident, then\nI should be able to\nswim underwater now.\nHmmmm . . .\n How would I do that?\nLets see . . .\nº",
-     "ko": "\n자신 있으면\n더 잘할 수 있을\n텐데.\n"
+     "ko": "\n자신이 좀 더 붙으면\n이제 물속에서도\n헤엄칠 수 있을\n텐데.\n흠. . .\n어떻게 하더라?\n어디 보자. . .\nº"
     },
     {
      "id": 3267,
@@ -124,13 +124,13 @@
      "id": 3268,
      "bytes": 57,
      "en": "Then, once I'm underwater,\nhold down © to\n make me swim\nº",
-     "ko": "물속에 들어가면\n© 를 계속 눌러\n헤엄친다.\n"
+     "ko": "물속에 들어가면\n© 를 계속 눌러야\n헤엄친다.\nº"
     },
     {
      "id": 3269,
      "bytes": 53,
      "en": "Point ±\nin the direction you\nwant to go.\nThat's it!\nº",
-     "ko": "± 로\n가고 싶은 쪽을\n가리켜라.\n끝!\n"
+     "ko": "± 로\n가고 싶은 쪽을\n가리키면 돼.\n바로 그거야!\nº"
     },
     {
      "id": 3270,
