@@ -98,3 +98,7 @@ __declspec(dllexport) void kr_fix_thunks(uint8_t* rdram, void* ctx) {
     }
     VirtualFree(file, 0, MEM_RELEASE);
 }
+
+#ifdef PAD_STATES
+#include "padstate.c"
+#endif

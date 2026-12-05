@@ -89,14 +89,21 @@ def main():
         return out, metas
     BW.make_banks = make_banks
 
-    # 1-2) ★리컴프(RT64) 에서는 줄 맨 윗행(yoff 0)에 놓인 글리프 첫 잉크 행이 잘린다(12-05 하스피 Modern 스샷:
-    #      «하» 의 ㅎ 꼭지가 없음, N64 ares 는 정상) → 한글 글리프를 1px 내려 첫 잉크 행이 줄 윗행에 오지 않게(yoff+1)
-    orig_entry = BW.entry
+    # 1-2) ★리컴프(RT64 Modern)에서는 글리프 텍스처의 «첫 행»이 1/3~1/2 깎인다(12-05 하스피 «잘려» — 스샷 실측:
+    #      윗행 획 두께 ~3px, 다른 행 4~5px · N64 ares 는 정상). 위치(yoff) 문제가 아니라 텍스처 첫 행 문제라
+    #      1px 내리기로는 안 고쳐졌다 → 글리프 맨 위에 «빈 행 하나»를 넣어 깎이는 쪽을 빈 행으로(잉크 위치는 yoff 그대로 → +1 행)
+    import numpy as np
+    import struct as _st
+    import font as fontmod
 
     def entry(a):
-        e = bytearray(orig_entry(a))
-        e[3] += 1
-        return bytes(e)
+        ys = np.nonzero(a.any(1))[0]
+        y0, y1 = int(ys.min()), int(ys.max()) + 1
+        sub = np.vstack([np.zeros((1, BW.CELL_W), bool), a[y0:y1, :BW.CELL_W]])
+        h = sub.shape[0]
+        px = [15 if v else 0 for v in sub.ravel()]
+        pl = fontmod.encode_rle(px, BW.CELL_W, h)
+        return _st.pack('>BBBBI', BW.CELL_W, h, BW.SYL_XOFF & 0xFF, y0, fontmod.ENTRY_HEADER + len(pl)) + pl
     BW.entry = entry
 
     # 2) 묶음은 롬이 아니라 모드로 — 내용만 잡아 둔다
